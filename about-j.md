@@ -55,13 +55,15 @@ title: Ryoji Tanabe
 
 ### 学会活動歴
 
+
 * Program Committee Member
-  * GECCO: 2016-
-  * CEC: 2014, 2016-2024
+  * GECCO
+  * PPSN
+  * EMO
 * Reviewer
   * IEEE Transactions on Evolutionary Computation
-  * IEEE Transactions on Cybernetics
-  * Swarm and Evolutionary Computation
+  * Evolutionary Computation
+  * ACM Transactions on Evolutionary Learning and Optimization
   * Applied Soft Computing
   * etc.
 * 所属学会

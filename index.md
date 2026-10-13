@@ -5,12 +5,15 @@ title: Ryoji Tanabe
 
 ## NEWS
 
+* 2026.10.13 I was recognized as one of the world's top 2% of scientists in both the career-long and single-year categories of Stanford University's 2025 ranking. [link](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9).
 * 2026.05.27 Our two papers have been accepted to [PPSN2026](https://ppsn2026.disi.unitn.it/). The first author of one paper is a second year graduate student in my lab. Congratulations to [Mogami-san](https://ryuichi-mogami.github.io/)!
     * Ryuichi Mogami and Ryoji Tanabe: Effects of Objective Normalization on Regions of Interest in Preference-Based Evolutionary Multi-Objective Optimization, [pdf](https://arxiv.org/abs/2606.16382), poster
     * Ryoji Tanabe: Quantitative Performance Analysis of Stopping Criteria for CMA-ES, [pdf](https://arxiv.org/abs/2606.09220), poster	
 * 2026.03.21 Our two papers have been accepted to [ACM GECCO2026](https://gecco-2026.sigevo.org/). The two first authors are second year graduate students in my lab. Congratulations to Kitamura-san and [Mogami-san](https://ryuichi-mogami.github.io/)!
     * Kenji Kitamura and Ryoji Tanabe: Benchmarking Stopping Criteria for Evolutionary Multi-objective Optimization, [pdf](https://arxiv.org/abs/2604.25458), slides
     * Ryuichi Mogami and Ryoji Tanabe: A Bi-Criteria Selection Framework for Incorporating Preference Information into Evolutionary Multi-objective Optimization, [pdf](https://dl.acm.org/doi/10.1145/3795095.3805083), slides
+
+{% comment %}
 * 2025.09.26 I have been ranked as the top 2% of the world's scientists in 2024 in a list released by Stanford University. [link](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8). 
 * 2025.03.19 Our paper has been accepted to [ACM GECCO2025](https://gecco-2025.sigevo.org/). The first author is a second year graduate student in my lab. Congratulations to [Korogi-san](https://rogi52.github.io/)!
     * Keisuke Korogi and Ryoji Tanabe: Analyzing the Landscape of the Indicator-based Subset Selection Problem, [pdf](https://arxiv.org/abs/2504.08282), [slides](pdf/kt-gecco2025-slides.pdf)
@@ -18,8 +21,6 @@ title: Ryoji Tanabe
     * Ryoji Tanabe (PI): A Self-adaptive Automated Algorithm Selection System for Black Box Optimization
 * 2025.01.25 Our paper has been accepted to [IEEE Transactions on Evolutionary Computation](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4235). The first author is a second year graduate student in my lab. Congratulations to [Korogi-san](https://rogi52.github.io/)!
     * Keisuke Korogi, Ryoji Tanabe: Speeding up Local Search for the Indicator-based Subset Selection Problem by a Candidate List Strategy, [pdf](https://arxiv.org/abs/2503.04224), [supplement](https://raw.githubusercontent.com/rogi52/issp_ls_clist/main/tevc2025_issp_supp.pdf), [code](https://github.com/rogi52/issp_ls_clist) , [link](https://ieeexplore.ieee.org/document/10874145)
-	
-{% comment %}
 * 2024.11.18 I have been ranked as the top 2% of the world's scientists in 2023 in a list released by Stanford University. [link](https://elsevier.digitalcommonsdata.com/public-files/datasets/btchxktzyw/files/5c0c334e-53d9-421b-b344-3ced6fc8d857/file_downloaded). 
 * 2024.6.1 Our paper has been accepted to [PPSN2024](https://ppsn2024.fh-ooe.at/). Congratulations to Arnaud and Sébastien!
     * Arnaud Liefooghe, Ryoji Tanabe, and Sébastien Verel: Contrasting the Landscapes of Feature Selection under Different Machine Learning Models. [pdf](https://ulco.hal.science/hal-04692860/file/liefooghe-ppsn2024.pdf), [poster](pdf/ltv-ppsn2024-slide.pdf)
