@@ -11,7 +11,7 @@ All pdf files on this page are author's versions, not final published versions.
 
 ## Refereed Journal Papers
 
-### 2025
+### 2026
 
 * Keisuke Korogi, Ryoji Tanabe: **Speeding up Local Search for the Indicator-based Subset Selection Problem by a Candidate List Strategy**, [IEEE Transactions on Evolutionary Computation](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4235), [pdf](https://arxiv.org/abs/2503.04224), [supplement](https://raw.githubusercontent.com/rogi52/issp_ls_clist/main/tevc2025_issp_supp.pdf), [code](https://github.com/rogi52/issp_ls_clist) , [link](https://ieeexplore.ieee.org/document/10874145)
 
@@ -58,6 +58,12 @@ None.
 ---
 
 ## Refereed Conference Papers
+
+### 2027
+
+* Arnaud Liefooghe and Ryoji Tanabe: **Dissecting the Landscape of Multiobjective Feature Selection**, Proc. International Conference on Evolutionary Multi-Criterion Optimization [(EMO2027)](https://www.emo2027.org/), pdf
+* Keisuke Korogi and Ryoji Tanabe: **Dynamic Programming for the Indicator-based Subset Selection Problem with IGD, IGD$^+$, R2, and NR2 in Bi-objective Optimization**, Proc. International Conference on Evolutionary Multi-Criterion Optimization [(EMO2027)](https://www.emo2027.org/), pdf
+* Keisuke Korogi and Ryoji Tanabe: **Benchmarking Stopping Criteria for Evolutionary Multiobjective Optimization under the Selected Subset Scenario**, Proc. International Conference on Evolutionary Multi-Criterion Optimization [(EMO2027)](https://www.emo2027.org/), pdf
 
 ### 2026
 

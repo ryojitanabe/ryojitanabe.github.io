@@ -5,6 +5,10 @@ title: Ryoji Tanabe
 
 ## NEWS
 
+* 2026.12.01 Our three papers have been accepted to [EMO2027](https://www.emo2027.org/). Congratulations to [Arnaud](http://sites.google.com/site/arnaudliefooghe/) and [Korogi-san](https://rogi52.github.io/)!
+    * Arnaud Liefooghe and Ryoji Tanabe: Dissecting the Landscape of Multiobjective Feature Selection, pdf	
+    * Keisuke Korogi and Ryoji Tanabe: Dynamic Programming for the Indicator-based Subset Selection Problem with IGD, IGD$^+$, R2, and NR2 in Bi-objective Optimization, pdf
+    * Keisuke Korogi and Ryoji Tanabe: Benchmarking Stopping Criteria for Evolutionary Multiobjective Optimization under the Selected Subset Scenario, pdf			
 * 2026.10.13 I was recognized as one of the world's top 2% of scientists in both the career-long and single-year categories of Stanford University's 2025 ranking. [link](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9).
 * 2026.05.27 Our two papers have been accepted to [PPSN2026](https://ppsn2026.disi.unitn.it/). The first author of one paper is a second year graduate student in my lab. Congratulations to [Mogami-san](https://ryuichi-mogami.github.io/)!
     * Ryuichi Mogami and Ryoji Tanabe: Effects of Objective Normalization on Regions of Interest in Preference-Based Evolutionary Multi-Objective Optimization, [pdf](https://arxiv.org/abs/2606.16382), poster

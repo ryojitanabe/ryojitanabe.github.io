@@ -5,7 +5,10 @@ title: Ryoji Tanabe
 
 ### お知らせ
 
-
+* 2026年12月01日 私達の3本の論文が国際会議[EMO2027](https://www.emo2027.org/)に採択されました. 1本は[Arnaud Liefooghe先生](http://sites.google.com/site/arnaudliefooghe/)  (University of Littoral) との共同研究の成果です. 2本の第1著者の[興呂木さん](https://rogi52.github.io/)は博士2年生です.
+    * Arnaud Liefooghe and Ryoji Tanabe: Dissecting the Landscape of Multiobjective Feature Selection, pdf	
+    * Keisuke Korogi and Ryoji Tanabe: Dynamic Programming for the Indicator-based Subset Selection Problem with IGD, IGD$^+$, R2, and NR2 in Bi-objective Optimization, pdf
+    * Keisuke Korogi and Ryoji Tanabe: Benchmarking Stopping Criteria for Evolutionary Multiobjective Optimization under the Selected Subset Scenario, pdf			
 * 2026年10月13日 2025年の世界科学者上位2%リストに生涯・単年の両区分でランクインしました. [link](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9). 
 * 2026年05月27日 私達の2本の論文が国際会議[PPSN2026](https://ppsn2026.disi.unitn.it/)に採択されました. 1つ目の論文の第1著者の[最上さん](https://ryuichi-mogami.github.io/)は修士2年生です.
     * Ryuichi Mogami and Ryoji Tanabe: Effects of Objective Normalization on Regions of Interest in Preference-Based Evolutionary Multi-Objective Optimization, [pdf](https://arxiv.org/abs/2606.16382), poster
